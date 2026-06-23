@@ -1,0 +1,23 @@
+[
+     {
+          "id": 1,
+          "name": "Hoodies",
+          "image": "/frontend/images/category/hoodie.jpg"
+     },
+     {
+          "id": 2,
+          "name": "Shoes",
+          "image": "/frontend/images/category/shoe.jpg"
+     },
+     {
+          "id": 3,
+          "name": "Jackets",
+          "image": "/frontend/images/category/jacket.jpg"
+     },
+     {
+          "id": 4,
+          "name": "SweatShirts",
+          "image": "/frontend/images/category/sweatshirt.jpg"
+     }
+
+]

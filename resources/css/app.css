@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    /* font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; */
+    font-family: "Bai Jamjuree","Open Sans" !important; 
+  }
+
+/* styles.css */
+input[type="text"]:focus {
+    --tw-ring-color: none;
+    --tw-ring-shadow: none;
+}
+
+input[type="text"]{
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color) !important;
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color) !important;
+    box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important;
+}
+
+.MuiInputBase-input{
+    --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color) !important;
+    --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color) !important;
+    box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important;
+}
+
+.ql-editor {
+    font-size: 16px; /* Increase the font size to your desired value */
+  }
+
+.filepond--item {
+    width: calc(50% - 0.5em);
+}
+
+.table-custom-bg {
+    --bs-body-bg: white;
+}
+
+.fs-7 {
+    font-size: 1em;
+}
+
+.fs-8 {
+    font-size: 0.9em;
+}
+
+a.filepond--credits {
+    display: none;
+}
+
+.modalFade {
+    width: 50vw;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.bg-table-head {
+    background-color: rgb(243 244 246) !important;
+}
+
+.text-truncate-two-lines {
+    display: -webkit-box;
+    /* Use a flexbox-like layout for text */
+    -webkit-box-orient: vertical;
+    /* Set the orientation to vertical */
+    overflow: hidden;
+    /* Hide overflowing content */
+    text-overflow: ellipsis;
+    /* Add ellipsis (...) */
+    -webkit-line-clamp: 2;
+    /* Limit text to 2 lines */
+    line-clamp: 2;
+    /* Fallback for other browsers (modern support) */
+    max-height: 3rem;
+    /* Approximate height for two lines (adjust if needed) */
+    white-space: normal;
+    /* Ensure text wraps */
+}
+
+.active {
+    color: #3B71CA !important;
+}
+
+
+.sidebar-body .no-arrow-label {
+    display: block;
+    padding: 12px 20px;
+    font-size: 11px;
+    font-family: "Archivo", sans-serif;
+    text-transform: uppercase;
+    color: #6e7985;
+    letter-spacing: 0.7px;
+    position: relative;
+    cursor: pointer;
+}
+
+.content {
+    margin-left: 270px;
+    margin-right: 20px;
+    margin-top: 90px;
+}
+
+.form-control {
+    border-color: gainsboro !important;
+}
+
+.form-control:focus {
+    outline: none !important;
+    /* Remove the default focus outline (blue glow) */
+    box-shadow: none !important;
+    /* Remove the box-shadow (often a blue outline) */
+    border-color: gray !important;
+    /* Keep the border color as gainsboro (or any other color) */
+}
+
+/* Ensure that the sidebar and content area are styled properly */
+body.sidebar-show .sidebar {
+    transform: translateX(0);
+    transition: transform 0.1s ease;
+}
+
+body.sidebar-hide .sidebar {
+    transform: translateX(-230px);
+    /* Adjust based on your sidebar width */
+    transition: transform 0.1s ease;
+}
+
+.content-expanded {
+    margin-left: 20px;
+    /* Adjust based on your sidebar width */
+    margin-right: 20px;
+    transition: margin-left 0.1s ease;
+}
+
+@media (max-width: 991px) {
+    .content {
+        margin-left: 20px;
+        /* Less margin on small screens */
+        margin-right: 20px;
+    }
+
+    body.sidebar-show .sidebar {
+        transform: translateX(0);
+    }
+
+    body.sidebar-hide .sidebar {
+        transform: translateX(-100%);
+        /* Slide out completely */
+    }
+
+}
+
+
+
+
+
+
+
+/* D&S */
+
+/* From Uiverse.io by SteveBloX */ 
+.card1 {
+    box-sizing: border-box;
+    width: 190px;
+    height: 254px;
+    background: rgba(217, 217, 217, 0.58);
+    border: 1px solid white;
+    box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(6px);
+    border-radius: 17px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    font-weight: bolder;
+    color: black;
+  }
+  
+  .card1:hover {
+    border: 1px solid black;
+    transform: scale(1.05);
+  }
+  
+  .card1:active {
+    transform: scale(0.95) rotateZ(1.7deg);
+  }
+
+  
